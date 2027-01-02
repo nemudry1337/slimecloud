@@ -1,0 +1,8 @@
+PIXELBOX LITE EDITION
+--------------------
+- Integrated the user's PixelBox Lite library into the controller UI.
+- Added high-resolution pixel backdrop and pixel-art mining turtle motif.
+- Added automatic PixelBox canvas resizing for terminal/monitor size changes.
+- Added safe text-only fallback if PixelBox is unavailable.
+- Preserved the English UI, keyboard navigation, network protocol and turtle agent.
+- Added installation guide and bundled PixelBox Lite MIT license.
